@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>E-commerce Navbar - Experiment 10</title>
+
+    <style>
+        body {
+            font-family: "Times New Roman", serif;
+            margin: 15px;
+        }
+
+        /* Main navigation bar */
+        .navbar {
+            background-color: #222222;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px;
+        }
+
+        /* Website logo */
+        .logo {
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        /* Navigation links */
+        .menu a {
+            display: inline-block;
+            color: white;
+            text-decoration: none;
+            margin: 0 8px;
+            font-size: 14px;
+        }
+
+        /* Cart and login buttons */
+        .right a {
+            color: white;
+            text-decoration: none;
+            margin: 5px;
+            font-size: 14px;
+        }
+
+        /* Responsive design for mobile */
+        @media (max-width: 600px) {
+            .navbar {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            .menu {
+                display: flex;
+                flex-direction: column;
+                text-align: center;
+                gap: 10px;
+            }
+        }
+
+        .student-info {
+            margin-top: 25px;
+            padding-top: 10px;
+            border-top: 1px solid #cccccc;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+
+        <div class="logo">ShopEase</div>
+
+        <div class="menu">
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">Categories</a>
+            <a href="#">Deals</a>
+            <a href="#">Contact</a>
+        </div>
+
+        <div class="right">
+            <a href="#">Cart 🛒</a>
+            <a href="#">Login</a>
+        </div>
+
+    </div>
+
+    <h3>Welcome to ShopEase!</h3>
+    <p>Your one-stop destination for all shopping needs.</p>
+
+    <div class="student-info">
+        <b>Name:</b> Nitin Singh Rana<br>
+        <b>Admission number:</b> 2026B15310438<br>
+        <b>Branch/Section:</b> CSE AIML / 4
+    </div>
+
+</body>
+</html>
